@@ -1,0 +1,57 @@
+intro = "Not everything I make begins with a dataset or a system. Outside work, I write, build imagined worlds, design, and make things by hand."
+
+[[projects]]
+id = "elsewhere"
+title = "Elsewhere™"
+kind = "Creative writing and worldbuilding"
+years = ""
+shape = "wide"
+tone = "ink"
+image = { src = "assets/images/personal/elsewhere.webp", alt = "Old stone buildings with arched windows and balconies lit by late-afternoon sun", width = 1080, height = 1080 }
+description = """
+An ongoing collection of scenes, novellas, dialogues, and fragments set in one imagined world. It isn't a single novel. Each piece adds to a shared universe of hundreds of interconnected characters.
+"""
+links = [ { label = "Read Elsewhere™", url = "https://elsewheretm.tumblr.com/" } ]
+
+[[projects]]
+id = "broken-brains"
+title = "Broken Brains"
+kind = "Experimental writing"
+years = "2021–present"
+tone = "forest"
+image = { src = "assets/images/personal/broken-brains.webp", alt = "Line drawing of a woman with a headscarf tied in a bow, arms crossed, glancing to the side", width = 720, height = 972, fit = "contain" }
+description = """
+Short, spontaneous pieces written at irregular intervals since 2021, with no fixed theme or form.
+"""
+
+[[projects]]
+id = "inked"
+title = "Inked"
+kind = "Short creative works"
+years = "Before 2021"
+tone = "stone"
+image = { src = "assets/images/personal/inked.webp", alt = "Line drawing of a woman with her hair in a bun, holding a knife and smiling slightly", width = 720, height = 972, fit = "contain" }
+description = """
+Earlier short pieces, written before 2021. Similar in form to *Broken Brains*, with a quieter, more reflective tone.
+"""
+
+[[projects]]
+id = "ang-bagong-makaluma"
+title = "Ang Bagong Makaluma"
+kind = "Creative project"
+years = ""
+image = { src = "assets/images/personal/ang-bagong-makaluma-emblem.webp", alt = "Ang Bagong Makaluma emblem: gold line-art ornament around a flower, ringed by the name, on a black background", width = 1000, height = 751 }
+description = """
+A creative project about the complexity behind Philippine debates. Where public issues are often flattened into two sides, it treats them as a spectrum. Collections are in development.
+"""
+
+[[projects]]
+id = "wireflower"
+title = "Wireflower"
+kind = "Handcrafted art"
+years = ""
+image = { src = "assets/images/personal/wireflower-coasters.webp", alt = "Four round Wireflower pieces in coral pink and white chenille stems, named Piper, Madeline, Amelia, and Sophia", width = 940, height = 705 }
+description = """
+A collaboration between two friends making handcrafted pieces from chenille stems. Each collection has its own color palette and look.
+"""
+links = [ { label = "Wireflower on Facebook", url = "https://www.facebook.com/wireflower" } ]

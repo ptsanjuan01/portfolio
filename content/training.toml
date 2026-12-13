@@ -1,0 +1,146 @@
+note = "Training attended, grouped by subject, followed by conferences, fora, and lectures. None of these are certifications unless stated."
+
+[[groups]]
+name = "Information systems and digital transformation"
+items = [
+  { title = "ISSP Workshop: Adoption of the New ISSP Template", org = "Department of Information and Communications Technology", date = "2026", hours = "8 hours" },
+  { title = "Orientation on the New ISSP Template", org = "Department of Information and Communications Technology", date = "2026", hours = "8 hours" },
+  { title = "Philippine National Public Key Infrastructure (PNPKI) Orientation", org = "Department of Information and Communications Technology", date = "2025", hours = "2 hours" },
+  { title = "Private Automatic Branch Exchange (PABX) Usage Training", org = "PLDT Kital", date = "2024", hours = "2 hours" },
+  { title = "Cybersecurity Training", org = "DICT CERT-PH", date = "2023", hours = "4 hours" },
+  { title = "Introduction to Smart Cities Technologies for the Philippines", org = "Department of Information and Communications Technology", date = "2022", hours = "4 hours" },
+  { title = "Google Workspace Refresher Training for End-Users and Administrators", org = "QSoftware", date = "2022", hours = "4 hours" },
+  { title = "Online Google Workspace User Training", org = "Google Philippines", date = "2021", hours = "4 hours" },
+  { title = "Philippine National Public Key Infrastructure (PNPKI) Orientation", org = "Department of Information and Communications Technology", date = "2020", hours = "1 hour" },
+]
+
+[[groups]]
+name = "Website development and digital design"
+items = [
+  { title = "Front-End and Back-End Website Development Training", org = "Learn Technology Today", date = "2026", hours = "30 hours" },
+  { title = "Principles of Design", org = "Department of Information and Communications Technology", date = "2024", hours = "8 hours" },
+  { title = "U.S. Embassy Talks: Top Strategies for Social Media Success", org = "U.S. Embassy", date = "2024", hours = "4 hours" },
+  { title = "BaLinkBayan Online Content Writing Workshop", org = "TalkShop", date = "2022", hours = "9 hours" },
+  { title = "Website Development, SEO, and Website Audit Training", org = "Department of Information and Communications Technology", date = "2021", hours = "14 hours" },
+  { title = "Copywriting Essentials: Create Clever and Compelling Content", org = "Inquirer Academy", date = "2021", hours = "16 hours" },
+  { title = "Design Thinking for Visual Communication Masterclass", org = "d.New Academy", date = "2020", hours = "16 hours" },
+]
+
+[[groups]]
+name = "Statistics and data analytics"
+items = [
+  { title = "Re-Echo Session on Statistics for Policy Analysis and MS Excel for Database Management", org = "Based on Philippine Statistical Research and Training Institute (PSRTI) courses", date = "2026", hours = "5 hours" },
+  { title = "Microsoft Power BI Introductory Training", org = "CocoTech Solutions", date = "2024", hours = "8 hours" },
+  { title = "Data Science: R Basics", org = "HarvardX via edX", date = "2023", hours = "10 hours" },
+]
+
+[[groups]]
+name = "Research methodology"
+items = [
+  { title = "Training Workshop on Designing Qualitative Social Science Research", org = "Philippine Social Science Council", date = "2025", hours = "16 hours" },
+  { title = "Batas Batas, Paano ka Ginawa? Workshop on Developing Legislative Agenda", org = "Commission on Filipinos Overseas", date = "2023", hours = "4 hours" },
+]
+
+[[groups]]
+name = "Strategic planning, monitoring, and evaluation"
+items = [
+  { title = "BaLinkBayan Monitoring and Evaluation Workshop", org = "WR Numero Research", date = "2024", hours = "24 hours" },
+  { title = "Doing Good Better: Training Series on Monitoring and Evaluation", org = "WR Numero Research", date = "2023", hours = "12 hours" },
+]
+
+[[groups]]
+name = "Quality management and internal auditing"
+items = [
+  { title = "Internal Quality Audit Training", org = "Development Academy of the Philippines", date = "2026", hours = "24 hours" },
+  { title = "Process- and Risk-Based Internal Audit (ISO 9001:2015)", org = "W3 Solutionz Training and Assessment Center", date = "2022", hours = "16 hours" },
+  { title = "ISO 9001:2015 Awareness Course", org = "W3 Solutionz Training and Assessment Center", date = "2022", hours = "8 hours" },
+  { title = "Internal Quality Audit Virtual Cascading and Turnover Workshop", org = "Commission on Filipinos Overseas", date = "2022", hours = "7 hours" },
+  { title = "Cascading of the CFO Quality Management System", org = "Commission on Filipinos Overseas", date = "2021", hours = "4 hours" },
+  { title = "ISO Quality Management System for Government Agencies", org = "Development Academy of the Philippines", date = "2020", hours = "2 hours" },
+]
+
+[[groups]]
+name = "Government procurement"
+items = [
+  { title = "Government Procurement Reform Act", org = "Government Procurement Policy Board", date = "2024", hours = "16 hours" },
+  { title = "Workshop on Delegated Procurement", org = "Government Procurement Policy Board", date = "2024", hours = "8 hours" },
+]
+
+[[groups]]
+name = "Data privacy, records, and public information"
+items = [
+  { title = "Freedom of Information Training", org = "Presidential Communications Office", date = "2025", hours = "4 hours" },
+  { title = "Technical Assistance on Records Disposition Administration", org = "National Archives of the Philippines", date = "2024", hours = "3 hours" },
+  { title = "Access to Information Laws and Policies and Their Implementation", org = "UNESCO", date = "2024", hours = "6 hours" },
+  { title = "Data Privacy Orientation", org = "National Privacy Commission", date = "2023", hours = "4 hours" },
+]
+
+[[groups]]
+name = "Gender and Development"
+items = [
+  { title = "Empowering and Uplifting CFO Officers Towards Gender-Responsive Programs for Migrants", org = "UPLB, LoveYourself, Inc., Atty. Jan Karlo Magracia, and FIST Gym", date = "2025", hours = "8 hours" },
+  { title = "Basic GAD Concepts and Sexual Orientation, Gender Identity and Expression, and Sex Characteristics (SOGIESC)", org = "Philippine Commission on Women", date = "2025", hours = "8 hours" },
+  { title = "GAD Database", org = "Philippine Commission on Women", date = "2025", hours = "8 hours" },
+  { title = "Use of the HGDG Tool in Mainstreaming Gender Elements in the Project Development Cycle", org = "Philippine Commission on Women", date = "2025", hours = "8 hours" },
+  { title = "Gender Analysis", org = "Philippine Commission on Women", date = "2025", hours = "8 hours" },
+  { title = "GAD Planning and Budgeting Forum for NGAs", org = "Philippine Commission on Women", date = "2024", hours = "8 hours" },
+  { title = "There's Gotta Be More Than 5%: From GAD Plan Preparation to GAD Funds Audit", org = "Philippine Commission on Women", date = "2024", hours = "8 hours" },
+  { title = "Roadmap to Gender Equality and Women Empowerment: Charting the Course Through GAD Agenda", org = "Philippine Commission on Women", date = "2024", hours = "8 hours" },
+  { title = "Empowerment and Inclusivity: Capacitating CFO on GAD-Related Laws, Economic Start-Ups, and Self-Defense", org = "UP College of Law and FIST Gym", date = "2024", hours = "8 hours" },
+  { title = "What a GeRL Wants: Gender-Responsive Local Governance", org = "Philippine Commission on Women", date = "2024", hours = "8 hours" },
+  { title = "From the Margins to the Mainstream: Bridging GM and GA into Practice", org = "Philippine Commission on Women", date = "2024", hours = "8 hours" },
+  { title = "Laws Relating to Women", org = "Atty. Jay Dejaresco", date = "2022", hours = "1 hour" },
+  { title = "GAD Concepts and Sexual Orientation, Gender Identity and Expression, and Sex Characteristics (SOGIESC)", org = "Philippine Commission on Women", date = "2022", hours = "6 hours" },
+]
+
+[[groups]]
+name = "Communication and leadership"
+items = [
+  { title = "Leadership Training Seminar for CFO Management and Senior Officials", org = "Mr. Archie Inlong", date = "2024", hours = "9 hours" },
+  { title = "Training on Effective Communication and Completed Staff Work", org = "Mr. Leonel Tanganco", date = "2023", hours = "6 hours" },
+  { title = "Customer Service in the New Normal", org = "Center for Innovation, Change, and Productivity", date = "2021", hours = "3 hours" },
+]
+
+[[groups]]
+name = "Migration and public policy"
+items = [
+  { title = "Re-Echo Session on Global Migration Course", org = "Based on UP-CIFAL Philippines course", date = "2026", hours = "4 hours" },
+]
+
+[[groups]]
+name = "Inclusion"
+items = [
+  { title = "Disability Sensitivity Training", org = "Quezon City Persons with Disability Affairs Office", date = "2025", hours = "3 hours" },
+  { title = "Disability Sensitivity Training", org = "National Council on Disability Affairs", date = "2024", hours = "2 hours" },
+]
+
+[[groups]]
+name = "Safety and preparedness"
+items = [
+  { title = "Disaster Preparedness Training", org = "Bureau of Fire Protection", date = "2023", hours = "3 hours" },
+  { title = "Fire Safety Orientation and Earthquake Drill", org = "Bureau of Fire Protection", date = "2022", hours = "3 hours" },
+  { title = "Fire Prevention and Safety", org = "Bureau of Fire Protection", date = "2021", hours = "2 hours" },
+]
+
+[[groups]]
+name = "Conferences, fora, and lectures"
+items = [
+  { title = "Regional Dissemination Forum on the 2025 National Migration Survey and the 2024 Census of Population", org = "Philippine Statistics Authority Regional Statistical Services Office IV-A", date = "2026", hours = "8 hours" },
+  { title = "GovMedia Summit", org = "GovMedia", date = "2026", hours = "8 hours" },
+  { title = "Policy Dialogue on Overseas Voting with the Filipino Diaspora", org = "Commission on Elections", date = "2026", hours = "3 hours" },
+  { title = "Migration in the Age of Disruption: Technology, Misinformation, and Shifting Geopolitical Boundaries", org = "UP-CIFAL Philippines", date = "2025", hours = "2 hours" },
+  { title = "1st National Community-Based Monitoring System Convention", org = "Philippine Statistics Authority", date = "2025", hours = "8 hours" },
+  { title = "Migration Talks: Global Classroom, Local Experiences", org = "Ateneo de Manila University", date = "2025", hours = "2 hours" },
+  { title = "Migration Talks: YouLeaD the Change: Diaspora Youth Called to Embrace their Roots and Redefine Leadership", org = "Commission on Filipinos Overseas", date = "2025", hours = "2 hours" },
+  { title = "Migration Talks: e-Boto Mo, Kabayan! Makialam at Makisangkot sa Makabagong Halalan", org = "Commission on Filipinos Overseas", date = "2025", hours = "2 hours" },
+  { title = "Migration Talks: The Cultural and Natural Treasures of the Philippines", org = "Dr. Almira Astudillo Gilles", date = "2025", hours = "2 hours" },
+  { title = "Roundtable Discussion on Gulf Migration from the Philippines Beyond Labor: Exploring the Nexus Between Filipinos and the United Arab Emirates (UAE) Cities", org = "UP College of Social Sciences and Philosophy", date = "2025", hours = "5 hours" },
+  { title = "Forum on Filipinos Finding Job Opportunities and How They're Faring in Central and Eastern Europe", org = "Scalabrini Migration Center", date = "2025", hours = "2 hours" },
+  { title = "Migration Talks: Lecture on Philippine Migration", org = "University of Asia and the Pacific", date = "2025", hours = "2 hours" },
+  { title = "iconNECt 2025 Series: Nuclear Science and Technology for Philippine Sustainable Development", org = "UP National Engineering Center", date = "2025", hours = "2 hours" },
+  { title = "Beijing Platform for Action 30+ Forum", org = "Philippine Commission on Women", date = "2024", hours = "8 hours" },
+  { title = "Women Workers' Agenda Launch", org = "International Labour Organization", date = "2024", hours = "8 hours" },
+  { title = "2024 Technical Meeting of Focal Points on International Labour Migration Statistics in ASEAN", org = "International Labour Organization", date = "2024", hours = "16 hours" },
+  { title = "Freedom of Information Summit", org = "Presidential Communications Office", date = "2024 and 2025", hours = "8 hours" },
+  { title = "Integrating Migrant Research Insights into Public Policy", org = "Philippine Migration Research Network and Philippine Social Science Council", date = "2022", hours = "2 hours" },
+]
